@@ -295,7 +295,7 @@ h2 { font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -0.035em; }
   .dropdown-list { display: none; }
   .dropdown-category.open .dropdown-list { display: grid; }
   .dropdown-category.open .category-toggle { transform: rotate(45deg); }
-  .hero { min-height: auto; }
+  .hero { min-height: auto; padding-top: 124px; }
   .hero-actions .btn { width: 100%; }
   .about-points, .skill-groups, .projects-grid.two, .case-grid { grid-template-columns: 1fr; }
   .seo-projects-grid .project-card:last-child { width: auto; justify-self: stretch; }
