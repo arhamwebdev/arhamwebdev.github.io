@@ -1,10 +1,10 @@
-# Arham Lodhi Portfolio Website
+# Muhammad Arham Portfolio Website
 
 Premium, responsive personal portfolio website built with plain HTML, CSS and JavaScript for free GitHub Pages hosting.
 
 ## Positioning
 
-Arham Lodhi — Full-Stack Web Developer | WordPress Developer | SEO Team
+Muhammad Arham — Full-Stack Web Developer | WordPress Developer | SEO Team
 
 Tagline: Building Modern Websites & Growing Businesses Online.
 
@@ -13,7 +13,7 @@ Tagline: Building Modern Websites & Growing Businesses Online.
 - `index.html` — page structure and content
 - `style.css` — premium navy design, responsive layout, dropdown and animations
 - `script.js` — mobile menu, Services dropdown, screenshot lightbox and contact email workflow
-- `images/profile-photo.jpg` — Arham Lodhi profile photo
+- `images/profile-photo.jpg` — Muhammad Arham profile photo
 - `images/favicon.svg` — AL favicon
 - `images/project-grams-to-cups.png` — Grams to Cups Converter screenshot
 - `images/project-minecraft-circle.png` — Minecraft Circle Generator screenshot

@@ -1,4 +1,4 @@
-// Arham Lodhi Portfolio - beginner-friendly JavaScript
+// Muhammad Arham Portfolio - beginner-friendly JavaScript
 const CONTACT_EMAIL = "arhamlodhi3435@gmail.com";
 
 const navToggle = document.getElementById("navToggle");
