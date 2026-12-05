@@ -486,6 +486,9 @@
         </div>
 
         <form class="contact-form reveal" id="contactForm">
+          <input type="hidden" name="access_key" value="5ba4ea30-5ca3-4bb0-a3ec-e2c3a06ff286" />
+          <input type="hidden" name="subject" value="New portfolio enquiry" />
+          <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <label>
             Name
             <input type="text" name="name" placeholder="Enter your name" autocomplete="name" required />
@@ -537,8 +540,11 @@
             Message
             <textarea name="message" rows="5" placeholder="Tell me about your project" required></textarea>
           </label>
-          <button class="btn btn-primary" type="submit">Prepare Email</button>
-          <p class="form-note" id="formNote">Your message will open in Gmail or your email app for review. Press Send there to deliver it.</p>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit" id="submitButton">Send Message</button>
+            <a class="btn btn-whatsapp" href="https://wa.me/923253199272" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+          <p class="form-note" id="formNote" role="status" aria-live="polite">Send your message directly from this form.</p>
         </form>
       </div>
     </section>

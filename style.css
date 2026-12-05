@@ -198,6 +198,13 @@ h2 { font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -0.035em; }
 .contact-form select option { color: #06142f; }
 .form-note { color: var(--muted-2); font-size: 0.9rem; margin: 0; }
 .form-note a { color: #d9e9ff; font-weight: 750; }
+.form-note.success { color: #7ee2a8; }
+.form-note.error { color: #ffb4b4; }
+.form-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.btn-whatsapp { background: linear-gradient(135deg, #25d366, #128c7e); color: white; box-shadow: 0 18px 38px rgba(37,211,102,0.28); }
+.btn-whatsapp:hover { box-shadow: 0 22px 46px rgba(37,211,102,0.38); }
+.contact-form button:disabled { opacity: 0.72; cursor: wait; transform: none; }
+.honeypot { display: none !important; }
 
 .footer { position: relative; border-top: 1px solid rgba(255,255,255,0.08); background: linear-gradient(180deg, rgba(6,20,47,0.88), rgba(3,11,31,0.96)); padding: 64px 0 28px; overflow: hidden; }
 .footer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, transparent, var(--blue), var(--cyan), transparent); opacity: 0.85; }

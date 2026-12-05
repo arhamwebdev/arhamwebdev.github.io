@@ -160,40 +160,58 @@ if (imageModal && imageModalImg) {
   });
 }
 
-// Contact form: static GitHub Pages workflow.
-// It opens Gmail/email with the message ready; the visitor presses send there.
+// Contact form: Web3Forms submission without a page reload.
 const contactForm = document.getElementById("contactForm");
 const formNote = document.getElementById("formNote");
+const submitButton = document.getElementById("submitButton");
 
 if (contactForm) {
-  contactForm.addEventListener("submit", (event) => {
+  contactForm.addEventListener("submit", async (event) => {
     event.preventDefault();
 
     const formData = new FormData(contactForm);
     const name = String(formData.get("name") || "").trim();
-    const email = String(formData.get("email") || "").trim();
     const serviceRequired = String(formData.get("serviceRequired") || "").trim();
-    const budget = String(formData.get("budget") || "").trim();
-    const message = String(formData.get("message") || "").trim();
 
-    const subject = encodeURIComponent(`New ${serviceRequired || "project"} enquiry from ${name}`);
-    const body = encodeURIComponent(
-      `Name: ${name}\nEmail: ${email}\nService Required: ${serviceRequired}\nProject Budget: ${budget || "Not specified"}\n\nMessage:\n${message}`
-    );
+    formData.set("subject", `New ${serviceRequired || "project"} enquiry from ${name}`);
+    formData.set("from_name", name);
 
-    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONTACT_EMAIL)}&su=${subject}&body=${body}`;
-    const opened = window.open(gmailUrl, "_blank");
-
-    if (opened) {
-      // Keep the new tab from accessing this page through window.opener.
-      opened.opener = null;
-    } else {
-      // If pop-ups are blocked, fall back to the visitor's default email app.
-      window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.textContent = "Sending...";
+    }
+    if (formNote) {
+      formNote.className = "form-note";
+      formNote.textContent = "Sending your message...";
     }
 
-    if (formNote) {
-      formNote.innerHTML = `Gmail or your email app should open with the message ready. Please press send there to deliver it. If it does not open, email me at <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`;
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData,
+        headers: { Accept: "application/json" },
+      });
+      const result = await response.json().catch(() => ({}));
+
+      if (response.ok && result.success) {
+        contactForm.reset();
+        if (formNote) {
+          formNote.className = "form-note success";
+          formNote.textContent = "Thank you. Your message has been sent successfully.";
+        }
+      } else {
+        throw new Error(result.message || "Submission failed");
+      }
+    } catch (error) {
+      if (formNote) {
+        formNote.className = "form-note error";
+        formNote.innerHTML = `Sorry, your message could not be sent. Please try again or email me at <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`;
+      }
+    } finally {
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.textContent = "Send Message";
+      }
     }
   });
 }
