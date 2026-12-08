@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://arhamwebdev.github.io/sitemap.xml
+Sitemap: https://webwitharham.github.io/sitemap.xml

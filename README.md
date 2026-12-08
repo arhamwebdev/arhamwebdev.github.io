@@ -34,7 +34,7 @@ Tagline: Building Modern Websites & Growing Businesses Online.
 
 - Project buttons say **View Screenshot** where no live project URL is listed.
 - The three Google Search Console performance screenshots are original SEO work completed by the team (SEO led by Arham’s brother). Other SEO case-study deliverables are explicitly labelled demo/sample work. No unsupported rankings, traffic outcomes or testimonials are claimed.
-- GitHub: https://github.com/arhamwebdev
+- GitHub: https://github.com/webwitharham
 - Threads: https://www.threads.com/@webwitharham
 - Arham leads web design and development; his brother leads the team SEO work.
 - The contact form is static. It opens Gmail or the visitor's email app with the message ready; the visitor presses send there.
