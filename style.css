@@ -272,7 +272,9 @@ h2 { font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -0.035em; }
 @media (max-width: 760px) {
   .container { width: min(100% - 28px, var(--container)); }
   .section { padding: 78px 0; }
-  .nav-toggle { display: block; }
+  .nav-toggle { display: block; flex-shrink: 0; }
+  .logo-text small { display: none; }
+  .nav { gap: 12px; min-height: 76px; }
   .nav-links {
     position: absolute;
     top: 76px;
