@@ -48,7 +48,6 @@ button, input, select, textarea { font: inherit; }
 .logo-mark { width: 46px; height: 46px; display: grid; place-items: center; border-radius: 15px; background: linear-gradient(135deg, var(--blue), var(--cyan)); color: white; font-size: 0.92rem; border: 1px solid rgba(255,255,255,0.22); box-shadow: 0 12px 30px rgba(47,124,255,0.35); }
 .logo-text { display: grid; line-height: 1.08; }
 .logo-text strong { font-size: 1.05rem; }
-.logo-text small { color: var(--blue-light); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 3px; }
 .nav-links { display: flex; align-items: center; gap: 8px; color: var(--muted); font-weight: 700; padding: 7px; border: 1px solid rgba(255,255,255,0.08); border-radius: 999px; background: rgba(255,255,255,0.035); }
 .nav-links > a, .nav-link { transition: color 0.25s ease, transform 0.25s ease, background 0.25s ease; }
 .nav-links > a { padding: 9px 13px; border-radius: 999px; }
@@ -273,7 +272,6 @@ h2 { font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -0.035em; }
   .container { width: min(100% - 28px, var(--container)); }
   .section { padding: 78px 0; }
   .nav-toggle { display: block; flex-shrink: 0; }
-  .logo-text small { display: none; }
   .nav { gap: 12px; min-height: 76px; }
   .nav-links {
     position: absolute;
