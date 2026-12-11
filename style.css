@@ -131,7 +131,7 @@ h2 { font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -0.035em; }
 .about-card, .skill-group, .project-card, .service-card, .case-card, .why-card, .step-card, .contact-form, .seo-project-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 18px 50px rgba(0,0,0,0.18); }
 .about-card { padding: 34px; }
 .about-card p { color: var(--muted); font-size: 1.05rem; margin-top: 0; }
-.about-points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 26px; }
+.about-points { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 26px; }
 .about-points div { padding: 18px; border-radius: 18px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); }
 .about-points strong { display: block; margin-bottom: 6px; }
 .about-points span { color: var(--muted-2); font-size: 0.94rem; }
