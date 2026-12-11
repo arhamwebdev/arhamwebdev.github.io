@@ -240,9 +240,15 @@ h2 { font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -0.035em; }
 .footer-bottom p { margin: 0; }
 .hero-text, .section-subtitle, .about-card p, .skill-group p, .project-card p, .service-card p, .case-card p, .why-card p, .step-card p, .seo-project-card p, .category-heading p, .service-category-head p, .contact-copy p, .footer p { color: #cbd5e1; }
 
-.back-to-top { position: fixed; right: 22px; bottom: 22px; z-index: 120; width: 50px; height: 50px; border: 0; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--blue), var(--cyan)); color: white; font-size: 1.45rem; font-weight: 800; line-height: 1; cursor: pointer; box-shadow: 0 16px 38px rgba(14,165,233,0.35); opacity: 0; pointer-events: none; transform: translateY(12px); transition: opacity 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease; }
+.back-to-top { position: fixed; right: 22px; bottom: 86px; z-index: 120; width: 50px; height: 50px; border: 0; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--blue), var(--cyan)); color: white; font-size: 1.45rem; font-weight: 800; line-height: 1; cursor: pointer; box-shadow: 0 16px 38px rgba(14,165,233,0.35); opacity: 0; pointer-events: none; transform: translateY(12px); transition: opacity 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease; }
 .back-to-top.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
 .back-to-top:hover { transform: translateY(-3px); box-shadow: 0 20px 44px rgba(14,165,233,0.45); }
+.whatsapp-float { position: fixed; right: 22px; bottom: 22px; z-index: 120; width: 50px; height: 50px; border-radius: 50%; display: grid; place-items: center; background: #25d366; color: white; box-shadow: 0 16px 38px rgba(37,211,102,0.4); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+.whatsapp-float:hover { transform: translateY(-3px); box-shadow: 0 20px 44px rgba(37,211,102,0.5); }
+.section-cta { text-align: center; margin-top: 40px; }
+.section-cta p { font-size: 1.15rem; font-weight: 650; margin-bottom: 18px; }
+.steps-note { text-align: center; color: var(--muted); margin-top: 16px; }
+.contact-fast { margin-top: 12px; }
 .image-modal { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; padding: 24px; background: rgba(2,6,23,0.9); opacity: 0; pointer-events: none; transition: opacity 0.25s ease; }
 .image-modal.open { opacity: 1; pointer-events: auto; }
 .image-modal-figure { margin: 0; max-width: min(1180px, 96vw); text-align: center; }
